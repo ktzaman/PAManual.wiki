@@ -3,7 +3,7 @@ We host several Data Carpentry and Software Carpentry workshops every year. You 
 The following checklist will lead you through the logistics of each workshop:<br>
 1. [[Reserve rooms|Reserving-Rooms]] <br>
 2. [[Order catering|Catering]] <br>
-3. Set up Git pages (repo and advertisement) <br>
+3. [[Set up Git|Set-up-Git]] pages (repo and advertisement) <br>
 4. Notify national DC and SC offices <br>
 5. Set up and manage Eventbrite pages <br>
 6. Nametags and other supplies <br>
