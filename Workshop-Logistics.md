@@ -1,7 +1,7 @@
 We host several Data Carpentry and Software Carpentry workshops every year. You will work with Christina Koch for the Data Carpentry Workshops, and with Lauren Michael for the Software carpentry workshops. We generally hold them within one week of each other, with Data Carpentry first. Sometimes there are specialized workshops.
 
 The following checklist will lead you through the logistics of each workshop:<br>
-1. Reserve rooms <br>
+1. [[Reserve rooms|Reserving-Rooms]] <br>
 2. Order catering <br>
 3. Set up Git pages (repo and advertisement) <br>
 4. Notify national DC and SC offices <br>
