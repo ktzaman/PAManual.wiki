@@ -9,6 +9,15 @@ Workshop Logistics
 * Create nametags and handouts
 * Day-of logistics
 * Post event paperwork
+
 Purchasing Card
+
 Ordering Supplies
+
+Travel
+*Purchasing plane tickets
+*Reserving hotels
+*Reserving rental cars
+*Reimbursements
+
 Important People's Contact Info
