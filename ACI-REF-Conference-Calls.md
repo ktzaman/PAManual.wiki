@@ -26,7 +26,7 @@ Password: charlie11
 Click on History and Audio. Locate the most recent conference call recording. 
 Download the recording as an .mp3 file. Follow the naming convention yyyy-mm-dd conference call audio.mp3.
 
-### STEP 3: 
+## STEP 3: 
 
 UW Box: ACI-REF Project
 	→ Conference Calls
