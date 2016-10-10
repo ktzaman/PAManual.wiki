@@ -5,7 +5,7 @@ For the **data and software carpentry workshops**, we generally try to get the 3
 WARF manages this space, so if you want to check on availability, you can directly contact Shauna Barancyzk (sbarancyzk@warf.org) at 316-4391. She can tell you which dates are available for a workshop.
 <br>
 
-Alternatively, you can just [fill out this form,](https://towncenterspaces.org/virtualEMS/ClassicRequestForm.aspx?data=ity3Dem%2byxxGFZTQvNr975K4dCU8QwV7.) and Shauna will let you know if the space is available or not. If you are in a time crunch, you should call or email her.
+Alternatively, you can just [fill out this form,](https://discovery.wisc.edu/apply-reserve-space.) and Shauna will let you know if the space is available or not. If you are in a time crunch, you should call or email her.
 <br>
 ##Discovery Building Meeting Rooms##
 [Towncenter Space Application](https://towncenterspaces.org/VirtualEms/Login.aspx) <br>
