@@ -14,11 +14,12 @@ Make sure you know how much you can spend according to [state rates per person](
 * Itemized vendor receipt
 * Name/description of the event, business purpose, beginning/ending date(s)/times and justification for holding the event over a meal period
 * Note:  Some Divisional Business Offices require the use of an Events form:
-         Events – [Meal Payment Form](http://www.bussvc.wisc.edu/acct/forms.html#empf)
 
-         Events – [Reception Payment Form](http://www.bussvc.wisc.edu/acct/forms.html#erepf)
+         * Events – [Meal Payment Form](http://www.bussvc.wisc.edu/acct/forms.html#empf)
 
-         Events – [Refreshments Payment Form](http://www.bussvc.wisc.edu/acct/forms.html#erpf)
+         * Events – [Reception Payment Form](http://www.bussvc.wisc.edu/acct/forms.html#erepf)
+
+         * Events – [Refreshments Payment Form](http://www.bussvc.wisc.edu/acct/forms.html#erpf)
 
 * [List of attendees](https://drive.google.com/open?id=1ItszDXZM8JFWV6NPFIQQ7wQFsxTf8UX7ylZu2CBwtQI) indicating the name and affiliation of each participant
 
