@@ -8,6 +8,7 @@ Jennifer Goodall - catering in the Towncenter
 [Catering Menu](http://steenbocksonorchard.com/wp-content/menus/catering.pdf)
 
 Make sure you know how much you can spend according to [state rates per person](http://www.bussvc.wisc.edu/acct/policy/meetcon/meetcon.html). 
+
 * Expenses for hosted meals and events must be supported by the following:
 ** Itemized vendor receipt
 ** Name/description of the event, business purpose, beginning/ending date(s)/times and justification for holding the event over a meal period
