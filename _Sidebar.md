@@ -4,7 +4,7 @@ Workshop Logistics
 * Collect Information
 * Set up Git pages
 * Set up Eventbrite
-* Notify national office
+* [[Notify National Office|notify-national]]
 * Manage Eventbrite
 * Create nametags and handouts
 * Day-of logistics
