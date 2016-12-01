@@ -1,8 +1,8 @@
-Workshop Logistics
-* Reserve the Orchard View Room
-* Order catering
+[[Workshop Logistics|workshop-logistics]]
+* [[Reserve the Orchard View Room|reserving-rooms]]
+* [[Order catering|catering]]
 * Collect Information
-* Set up Git pages
+* [[Set up Git pages|set-up-git]]
 * Set up Eventbrite
 * [[Notify National Office|notify-national]]
 * Manage Eventbrite
