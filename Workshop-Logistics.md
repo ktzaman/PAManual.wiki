@@ -5,7 +5,7 @@ The following checklist will lead you through the logistics of each workshop:<br
 2. [[Order catering|Catering]] <br>
 3. [[Set up Git|Set-up-Git]] pages (repo and advertisement) <br>
 4. [[Notify national|notify-national]] DC and SC offices <br>
-5. Set up and manage Eventbrite pages <br>
+5. Set up and manage [[Eventbrite|eventbrite]] pages <br>
 6. Nametags and other supplies <br>
 7. Waitlist and Check ins <br>
 8. Post-workshop paperwork <br>
