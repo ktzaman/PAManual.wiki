@@ -5,7 +5,7 @@ EventBrite info:
 * AdvancedComputingUW1
 <br><br>
 Once you log in, you can look at old events for help with content and blurbs (under Manage Events). <br>
-TIP: you can copy an old event!! 
+**TIP: you can copy an old event!! **
 <br><br>
 **You will need the following info to set up the page:**
 * The dates of the workshop
