@@ -8,7 +8,7 @@
 * Day-of logistics
 * Post event paperwork
 
-Purchasing Card
+[[Purchasing Card|Purchasing Card]]
 
 Ordering Supplies
 
