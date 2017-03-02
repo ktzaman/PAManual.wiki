@@ -3,7 +3,7 @@
 
 #3rd Floor Teaching Lab#
 
-For the **data and software carpentry workshops**, we generally try to get the 3rd Floor Research Lab, also called the Orchard View Room, also called room 3280, in the Discovery Building. 
+For the **data and software carpentry workshops**, we generally try to get the 3rd Floor Research Lab, also called the [Orchard View Room](https://discovery.wisc.edu/orchard-view-room), also called room 3280, in the Discovery Building. 
 <br>
 WARF manages this space, so if you want to check on availability, you can directly contact Shauna Barancyzk (sbarancyzk@warf.org) at 316-4391. She can tell you which dates are available for a workshop.
 <br>
