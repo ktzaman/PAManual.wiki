@@ -1,4 +1,4 @@
-#General info for reserving rooms in the Discovery Building#
+# General info for reserving rooms in the Discovery Building
 [Info for WID employees](http://wid.wisc.edu/connect/for-employees/wid-events/)
 
 #3rd Floor Teaching Lab#
