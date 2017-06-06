@@ -17,15 +17,17 @@ Once you log in, you can look at old events for help with content and blurbs (un
 * waitlist (yes)
 * when does registration open? Should close 1 day before the event.
 * Link to Pre-survey questions for the confirmation messages (you can find these on the git advertisement pages that you created earlier)
-<br>
+
 **BE SURE TO ENABLE THE WAITLIST FEATURE!!!**
 <br>
 **Schedule emails to go out to attendees** 
+
 1 week before, 2 days before, and 1 week after. [[See example emails.|example-emails]]
+
 * 1 week before event, send a reminder that they are registered, that they need to do a pre-workshop survey, and that they need to attend both days. Encourage people to cancel their registration if they can't make it. 
-** After sending this email, change the max enrollment to 35. People will start to cancel their orders. As they do so, release tickets from the waitlist so that new people can register.
+* * After sending this email, change the max enrollment to 35. People will start to cancel their orders. As they do so, release tickets from the waitlist so that new people can register.
 * 2 days before the event, send a reminder with preparation instructions.
-** continue to manage the waitlist, keeping enrollment at 40
+* * continue to manage the waitlist, keeping enrollment at 40
 * 1 week after the event, remind them to do the post-workshop survey.
 <br>
 <br>
