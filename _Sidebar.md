@@ -16,7 +16,7 @@ Travel
 * Purchasing plane tickets
 * Reserving hotels
 * Reserving rental cars
-* Reimbursements
+* [[Reimbursements|Reimbursements]]
 
 Important People's Contact Info
 
