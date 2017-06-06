@@ -19,15 +19,15 @@ Once you log in, you can look at old events for help with content and blurbs (un
 * Link to Pre-survey questions for the confirmation messages (you can find these on the git advertisement pages that you created earlier)
 
 **BE SURE TO ENABLE THE WAITLIST FEATURE!!!**
-<br>
+<br><br>
 **Schedule emails to go out to attendees** 
 
 1 week before, 2 days before, and 1 week after. [[See example emails.|example-emails]]
 
 * 1 week before event, send a reminder that they are registered, that they need to do a pre-workshop survey, and that they need to attend both days. Encourage people to cancel their registration if they can't make it. 
-* * After sending this email, change the max enrollment to 35. People will start to cancel their orders. As they do so, release tickets from the waitlist so that new people can register.
+ * After sending this email, change the max enrollment to 35. People will start to cancel their orders. As they do so, release tickets from the waitlist so that new people can register.
 * 2 days before the event, send a reminder with preparation instructions.
-* * continue to manage the waitlist, keeping enrollment at 40
+ * continue to manage the waitlist, keeping enrollment at 40
 * 1 week after the event, remind them to do the post-workshop survey.
 <br>
 <br>
@@ -38,14 +38,13 @@ Once you log in, you can look at old events for help with content and blurbs (un
 * Make sure to test it.
 <br><br>
 **Keep track of enrollment.** 
-When enrollment hits 40, change the registration limit to 30, and then release wait list tickets. This way, nobody will be able to register who isn't already on the wait list. Encourage people to get on the wait list if they need a spot.
+When enrollment hits 40, change the registration limit to 30, and then release wait list tickets. This way, nobody will be able to register who isn't already on the waitlist. Encourage people to get on the waitlist if they need a spot.
 <br><br>
 **Send out advertising emails** to the ACI list (check mail chimp for examples), post it to the website, and include it in the updates. <br>
 Send to other lists: 
-*	THe Hacker Within
-*	ComBEE
-*	RSAG
-*	Digital Humanities
-*	Others (I send to sociology bc that’s my dept)
+* The Hacker Within
+* ComBEE
+* RSAG
+* Digital Humanities
+* Others (I send to sociology bc that’s my dept)
 <br><br>
-Start releasing wait list tickets a week before the event, as people drop off (especially after the 2nd email they get saying they should let us know if they can’t attend and there is a waiting list.)
