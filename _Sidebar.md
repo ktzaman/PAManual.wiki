@@ -5,7 +5,7 @@
 * [[Set Up and Manage Eventbrite|Eventbrite]]
 * [[Notify National Office|notify-national]]
 * [[Create nametags and handouts|create-nametags-and-handouts]]
-* Day-of logistics
+* [[Day-of logistics|day-of-logistics]]
 * Post event paperwork
 
 [[Purchasing Card|Purchasing Card]]
