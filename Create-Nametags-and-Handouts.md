@@ -10,6 +10,6 @@ Data Carpentry [Code of Conduct](http://www.datacarpentry.org/code-of-conduct/)
 
 DC Code of Conduct (see above)
 
-[Git](http://swcarpentry.github.io/git-novice/reference/) handout
-[Unix](http://swcarpentry.github.io/shell-novice/reference/) handout
+[Git](http://swcarpentry.github.io/git-novice/reference/) handout <br>
+[Unix](http://swcarpentry.github.io/shell-novice/reference/) handout <br>
 [Python](http://swcarpentry.github.io/python-novice-inflammation/reference/) handout
