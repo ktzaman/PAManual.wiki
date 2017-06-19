@@ -4,7 +4,7 @@
 * [[Set up Git pages|set-up-git]]
 * [[Set Up and Manage Eventbrite|Eventbrite]]
 * [[Notify National Office|notify-national]]
-* Create nametags and handouts
+* [[Create nametags and handouts|create-nametags-and-handouts]]
 * Day-of logistics
 * Post event paperwork
 
