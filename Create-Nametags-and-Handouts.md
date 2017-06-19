@@ -3,7 +3,7 @@
 Karl Broman's cheat sheets, [available here](https://drive.google.com/drive/folders/0ByxnVctErZReRGI0b3MzQmk2NTg?usp=sharing).
 
 Data Carpentry [Code of Conduct](http://www.datacarpentry.org/code-of-conduct/)
-[formatted for printing](https://drive.google.com/open?id=1d-U5W-xSevpvC5Bs0slYFkhhzpf5CxUsFG_qz8rPR6o)
+([formatted for printing](https://drive.google.com/open?id=1d-U5W-xSevpvC5Bs0slYFkhhzpf5CxUsFG_qz8rPR6o))
 
 
 ### Software Carpentry Workshops need the following handouts:
