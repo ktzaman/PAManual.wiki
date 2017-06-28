@@ -8,8 +8,8 @@
 * [[Day-of logistics|day-of-logistics]]
 * [[Post event paperwork|post-event-paperwork]]
 
-[[Purchasing Card|Purchasing Card]]
-
+[[Purchasing Card|Purchasing-Card]]
+[[Creating Updates|creating-updates]]
 Ordering Supplies
 
 Travel
