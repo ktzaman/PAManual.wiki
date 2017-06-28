@@ -6,7 +6,7 @@
 * [[Notify National Office|notify-national]]
 * [[Create nametags and handouts|create-nametags-and-handouts]]
 * [[Day-of logistics|day-of-logistics]]
-* Post event paperwork
+* [[Post event paperwork|post-event-paperwork]]
 
 [[Purchasing Card|Purchasing Card]]
 
