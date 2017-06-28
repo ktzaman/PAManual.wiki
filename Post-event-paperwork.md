@@ -2,3 +2,5 @@ You will get a bill from Steenbocks for food fairly quickly. You will get a bill
 
 You will type up the post-it feedback from each workshop. Here is [an example](https://drive.google.com/open?id=1hjIfKEH7cUlySLu77w1XmP6Z9yjDwFjer1i_D5VRYtA). 
 
+Maneesha will want a head count (registered plus attended).
+
