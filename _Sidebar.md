@@ -9,15 +9,11 @@
 * [[Post event paperwork|post-event-paperwork]]
 
 [[Purchasing Card|Purchasing-Card]]
+
 [[Creating Updates|creating-updates]]
-Ordering Supplies
 
-Travel
-* Purchasing plane tickets
-* Reserving hotels
-* Reserving rental cars
-* [[Reimbursements|Reimbursements]]
+[[Travel|travel]]
 
-Important People's Contact Info
+[[Reimbursements|Reimbursements]]
 
 [[ACI-REF Conference Calls|ACI-REF-Conference-Calls]]
