@@ -6,10 +6,10 @@
 * Paste directly into the new post that you just made
 * Go through and update everything
 <br>
-**Finding Events**
-* check today.wisc.edu for events coming up in the next few weeks. Search for computing, data, or research.
-* check mailing lists: RSAG, ACMS, SILO, The Hacker Within, ComBEE
-* check DoIt Software Training for Students and the Social Science Computing Cooperative for trainings and workshops
+ **Finding Events**
+ * check today.wisc.edu for events coming up in the next few weeks. Search for computing, data, or research.
+ * check mailing lists: RSAG, ACMS, SILO, The Hacker Within, ComBEE (find these from their websites)
+ * check DoIt Software Training for Students and the Social Science Computing Cooperative for trainings and workshops
 
 
 
